@@ -1,0 +1,7 @@
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+sdkconfig.before-*
+build.log
+components/esp_rtl_sdr/
