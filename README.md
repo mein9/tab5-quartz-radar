@@ -1,5 +1,7 @@
 # Tab5 Wideband Quartz Radar
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 Full-range RF Emitter & Quartz Crystal Polar Radar for the **M5Stack Tab5** (`ESP32-P4`, 1280×720 IPS touch, ES8388 speaker, High-Speed USB-A Host) with an **RTL-SDR Blog V4** (`24 MHz – 1.766 GHz`, plus `1–28.8 MHz` via the Blog V4 built-in upconverter).
 
 Works both standalone over USB-C and alongside **[M5Launcher](https://github.com/bmorcelli/Launcher)** OTA slots.
@@ -26,7 +28,7 @@ Works both standalone over USB-C and alongside **[M5Launcher](https://github.com
 
 ## Build
 
-Requires **ESP-IDF v5.5+** (`esp32p4`) and [`hardcoreerik/esp-rtl-sdr`](https://github.com/hardcoreerik/esp-rtl-sdr) placed in `components/esp_rtl_sdr` (AGPL-3.0, kept outside this MIT repository):
+Requires **ESP-IDF v5.5+** (`esp32p4`) and [`hardcoreerik/esp-rtl-sdr`](https://github.com/hardcoreerik/esp-rtl-sdr) placed in `components/esp_rtl_sdr` (AGPL-3.0-only, kept outside this repository):
 
 ```bash
 git clone https://github.com/hardcoreerik/esp-rtl-sdr.git components/esp_rtl_sdr
@@ -38,4 +40,6 @@ Flash standalone (`idf.py -p /dev/ttyACM0 flash`), or copy `build/tab5_quartz_ra
 
 ## License
 
-MIT for this repository's source files (`main/`). The external `esp_rtl_sdr` USB Host driver component is licensed under AGPL-3.0 by its upstream author.
+[MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`) for this repository's source files (`main/`) — permissive MIT-style terms for everyone except Anthropic, PBC. See [LICENSE](LICENSE).
+
+The external `esp_rtl_sdr` USB Host driver component is licensed under `AGPL-3.0-only` by its upstream author and is not included in this repository. Because `MITNC-1.0` is not AGPL-compatible, builds linked with `esp_rtl_sdr` are for local/personal use only and cannot be redistributed as combined binaries under `MITNC-1.0`. Earlier releases published under MIT remain subject to MIT as distributed.
